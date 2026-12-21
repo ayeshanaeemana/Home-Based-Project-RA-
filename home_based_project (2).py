@@ -78,6 +78,7 @@ plt.title('Floor vs Total Rooms')
 plt.xlabel('Total Rooms')
 plt.ylabel('Floor')
 st.pyplot(plt.gcf())
+plt.clf()
 
 data = pd.read_csv("istanbul_apartment_prices_2026 (1).csv")
 df = pd.DataFrame(data)
@@ -90,6 +91,7 @@ plt.xlabel('floor_category')
 plt.ylabel('price')
 plt.xticks(rotation=45)
 st.pyplot(plt.gcf())
+plt.clf()
 
 #[Furnished vs Unfurnished]
 df['furnished'].value_counts().plot(
@@ -102,7 +104,7 @@ df['furnished'].value_counts().plot(
 plt.title('Furnished vs Unfurnished Apartments')
 plt.ylabel('')
 st.pyplot(plt.gcf())
-
+plt.clf()
 #Vancant vs Occupied
 data = df[df['usage_status'].isin(['Tenant-occupied', 'Vacant'])]
 
@@ -116,3 +118,4 @@ data['usage_status'].value_counts().plot(
 plt.title('Tenant-occupied vs Vacant Apartments')
 plt.ylabel('')
 st.pyplot(plt.gcf())
+plt.clf()
