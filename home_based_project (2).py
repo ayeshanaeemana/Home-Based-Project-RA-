@@ -50,7 +50,7 @@ df.duplicated().sum()
 print(df)
 
 #REMOVE Duplicates
-df.drop_duplicated(inplace=True)
+df.drop_duplicates(inplace=True)
 print(df)
 
 
