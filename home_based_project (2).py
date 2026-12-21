@@ -25,7 +25,7 @@ st.write(df.head())
 #2nd  missing value ko check karna hn
 #isna.sum
 df.isna().sum()
-st.write(df.haed())
+st.write(df.head())
 
 #3rd  HANDLING MISSING VALUE:
 #[numerical column]
