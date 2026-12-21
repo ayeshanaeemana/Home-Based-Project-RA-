@@ -67,7 +67,7 @@ print(df)
 import matplotlib.pyplot as plt
 import seaborn as sns
 import pandas as pd
-data = pd.read_csv("istanbul_apartment_prices_2026.csv")
+data = pd.read_csv("istanbul_apartment_prices_2026 (1).csv")
 df = pd.DataFrame(data)
 df.head()
 
@@ -78,7 +78,7 @@ plt.xlabel('Total Rooms')
 plt.ylabel('Floor')
 plt.show()
 
-data = pd.read_csv("istanbul_apartment_prices_2026.csv")
+data = pd.read_csv("istanbul_apartment_prices_2026 (1).csv")
 df = pd.DataFrame(data)
 df.head()
 
