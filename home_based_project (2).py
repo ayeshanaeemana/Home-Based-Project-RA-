@@ -13,7 +13,7 @@ import seaborn as sns
 import numpy as np
 
 
-data = pd.read_csv("/content/istanbul_apartment_prices_2026.csv")
+data = pd.read_csv("istanbul_apartment_prices_2026.csv")
 
 #1st step we analyze and observe the DATA
 #Head
@@ -67,7 +67,7 @@ print(df)
 import matplotlib.pyplot as plt
 import seaborn as sns
 import pandas as pd
-data = pd.read_csv("/content/istanbul_apartment_prices_2026.csv")
+data = pd.read_csv("istanbul_apartment_prices_2026.csv")
 df = pd.DataFrame(data)
 df.head()
 
@@ -78,7 +78,7 @@ plt.xlabel('Total Rooms')
 plt.ylabel('Floor')
 plt.show()
 
-data = pd.read_csv("/content/istanbul_apartment_prices_2026.csv")
+data = pd.read_csv("istanbul_apartment_prices_2026.csv")
 df = pd.DataFrame(data)
 df.head()
 
