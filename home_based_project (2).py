@@ -11,7 +11,8 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 import numpy as np
-
+import streamlit as st
+st.title("Istanbul Apartment Project")
 
 data = pd.read_csv("istanbul_apartment_prices_2026 (1).csv")
 
