@@ -20,12 +20,12 @@ data = pd.read_csv("istanbul_apartment_prices_2026 (1).csv")
 #Head
 df=pd.DataFrame(data)
 df.head()
-st.write(df)
+st.write(df.head())
 
 #2nd  missing value ko check karna hn
 #isna.sum
 df.isna().sum()
-st.write(df)
+st.write(df.haed())
 
 #3rd  HANDLING MISSING VALUE:
 #[numerical column]
@@ -34,7 +34,7 @@ df['maintenance_fee'] = df['maintenance_fee'].fillna(
 )
 #Drop Duplicates
 df.drop_duplicates(inplace=True)
-st.write(df)
+st.write(df.head())
 #{i only drop those which already have similar option as well}
 #Drop
 df.drop(columns=["floor_category","building_condition","fuel_type","last_updated","complex_name","is_in_complex"], inplace=True)
@@ -43,16 +43,16 @@ st.write(df)
 #4th mein missing value ki jagah ko fill karna hn
 #Filllna
 df.fillna(np.nan, inplace=True)
-st.write(df)
+st.write(df.head())
 
 #5th check duplicates again and remove them
 #CHECK duplicates
 df.duplicated().sum()
-st.write(df)
+st.write(df.head())
 
 #REMOVE Duplicates
 df.drop_duplicates(inplace=True)
-st.write(df)
+st.write(df.head())
 
 
 
