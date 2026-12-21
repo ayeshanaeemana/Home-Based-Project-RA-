@@ -13,7 +13,7 @@ import seaborn as sns
 import numpy as np
 
 
-data = pd.read_csv("istanbul_apartment_prices_2026.csv")
+data = pd.read_csv("istanbul_apartment_prices_2026 (1).csv")
 
 #1st step we analyze and observe the DATA
 #Head
