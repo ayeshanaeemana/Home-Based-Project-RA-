@@ -20,12 +20,12 @@ data = pd.read_csv("istanbul_apartment_prices_2026 (1).csv")
 #Head
 df=pd.DataFrame(data)
 df.head()
-print(df)
+st.write(df)
 
 #2nd  missing value ko check karna hn
 #isna.sum
 df.isna().sum()
-print(df)
+st.write(df)
 
 #3rd  HANDLING MISSING VALUE:
 #[numerical column]
@@ -34,25 +34,25 @@ df['maintenance_fee'] = df['maintenance_fee'].fillna(
 )
 #Drop Duplicates
 df.drop_duplicates(inplace=True)
-print(df)
+st.write(df)
 #{i only drop those which already have similar option as well}
 #Drop
 df.drop(columns=["floor_category","building_condition","fuel_type","last_updated","complex_name","is_in_complex"], inplace=True)
-print(df)
+st.write(df)
 
 #4th mein missing value ki jagah ko fill karna hn
 #Filllna
 df.fillna(np.nan, inplace=True)
-print(df)
+st.write(df)
 
 #5th check duplicates again and remove them
 #CHECK duplicates
 df.duplicated().sum()
-print(df)
+st.write(df)
 
 #REMOVE Duplicates
 df.drop_duplicates(inplace=True)
-print(df)
+st.write(df)
 
 
 
@@ -77,7 +77,7 @@ sns.barplot(data=df, x='total_rooms', y='floor_category', color="violet")
 plt.title('Floor vs Total Rooms')
 plt.xlabel('Total Rooms')
 plt.ylabel('Floor')
-plt.show()
+st.pyplot(plt.gcf())
 
 data = pd.read_csv("istanbul_apartment_prices_2026 (1).csv")
 df = pd.DataFrame(data)
@@ -89,7 +89,7 @@ plt.title('Floor Category vs Apartment Price')
 plt.xlabel('floor_category')
 plt.ylabel('price')
 plt.xticks(rotation=45)
-plt.show()
+st.pyplot(plt.gcf())
 
 #[Furnished vs Unfurnished]
 df['furnished'].value_counts().plot(
@@ -101,7 +101,7 @@ df['furnished'].value_counts().plot(
 
 plt.title('Furnished vs Unfurnished Apartments')
 plt.ylabel('')
-plt.show()
+st.pyplot(plt.gcf())
 
 #Vancant vs Occupied
 data = df[df['usage_status'].isin(['Tenant-occupied', 'Vacant'])]
@@ -115,4 +115,4 @@ data['usage_status'].value_counts().plot(
 
 plt.title('Tenant-occupied vs Vacant Apartments')
 plt.ylabel('')
-plt.show()
+st.pyplot(plt.gcf())
